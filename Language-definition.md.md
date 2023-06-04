@@ -1,3 +1,4 @@
+```
 d, e, v, g, r, u
 
 Var = M0 = Acc, M1, M2, M3, M4, M5, ..., M127
@@ -43,3 +44,4 @@ devguru
 	v	Acc = 1
 	gu	M1 = Acc
 	ru	Acc += M1
+```
