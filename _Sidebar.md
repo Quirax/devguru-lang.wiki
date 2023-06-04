@@ -1,4 +1,3 @@
-- [Home](Home.md)
 - [언어 정의](Language-definition.md)
 - 기타 문서
     - [주요계획서](Proposal.md)
