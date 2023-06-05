@@ -1,11 +1,17 @@
 ## 기술적 검토
-- 명령어 객체 배열, 메모리 및 레지스터(ACC, PTR, PC) 및 체크포인트들을 관리하는 Machine 객체를 singleton으로 구현
-- 인터프리터 및 명령어 클래스는 인터프리터 패턴을 만족
-    - Interpreter는 Machine 객체로부터 다음 명령어 객체를 받아온 뒤 해당 객체를 실행함
-    - 명령어 객체는 Machine 객체의 getter/setter 등을 이용하여 명령을 수행
+- 전체적으로 인터프리터 패턴을 만족
+    - Machine 객체는 Context로서, Operator 배열, Memory 배열, Register 객체(ACC, PTR, PC) 및 Checkpoint 배열을 관리함
+    - Interpreter는 Parser로서, Machine 객체로부터 다음 명령어 객체를 받아온 뒤 해당 객체를 실행함
+    - Operator는 Nonterminal Expression으로서, Memory, Register, Checkpoint 객체 등으로부터 전달된 값을 이용하여 명령을 수행
+    - Memory, Register, Checkpoint는 Terminal Expression으로서, Machine 객체의 getter/setter 등을 이용하여 값을 불러오거나 저장함
+- 프로그램은 다음과 같은 초기화 과정을 거친 뒤, Interpreter를 호출하여 실행함
+    1. stdin이나 file로부터 스크립트를 입력받음
+    2. 입력된 스크립트를 tokenize함
+    3. token별로 명령어 Machine의 명령어 객체 배열에 저장한 뒤, Interpreter를 호출하여 실행함
 - 개발 언어는 ts
 - 테스트는 jest로 수행
     - 테스트는 예제 코드를 입력 후 의도된 대로 Machine의 상태가 결정되는지 확인함으로써 결정
+- 참고자료: https://johngrib.github.io/wiki/pattern/interpreter/
 
 ## 스프린트별 개발 목표 및 계획
 
