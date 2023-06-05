@@ -1,4 +1,5 @@
 ## 기술적 검토
+![image](https://github.com/quirax-lee/devguru-lang/assets/127095244/b2830f07-78fd-4cc5-b15b-462c7ee52023)
 - 전체적으로 인터프리터 패턴을 만족
     - Machine 객체는 Context로서, Operator 배열, Memory 배열, Register 객체(ACC, PTR, PC) 및 Checkpoint 배열을 관리함
     - Interpreter는 Parser로서, Machine 객체로부터 다음 명령어 객체를 받아온 뒤 해당 객체를 실행함
