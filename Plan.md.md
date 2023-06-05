@@ -8,13 +8,14 @@
 - 프로그램은 다음과 같은 초기화 과정을 거친 뒤, Interpreter를 호출하여 실행함
     1. stdin이나 file로부터 스크립트를 입력받음
     2. 입력된 스크립트를 tokenize함
-    3. token별로 명령어 Machine의 명령어 객체 배열에 저장한 뒤, Interpreter를 호출하여 실행함
+    3. token별로 명령어 Machine의 명령어 객체 배열에 저장함
 - 개발 언어는 ts
 - 테스트는 jest로 수행
     - 테스트는 예제 코드를 입력 후 의도된 대로 Machine의 상태가 결정되는지 확인함으로써 결정
 - 참고자료: https://johngrib.github.io/wiki/pattern/interpreter/
 
 ## 스프린트별 개발 목표 및 계획
+참고: 타 프로젝트 기타 여러 사정에 의하여 변경될 수 있음
 
 ### 1차 스프린트: 메모리 조작 및 모니터 출력 구현
 - 기간: 06/05 ~ 06/25
