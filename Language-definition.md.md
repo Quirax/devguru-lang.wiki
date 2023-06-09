@@ -22,36 +22,36 @@
 ### 메모리 조작 명령어
 #### 지정 메모리 조작 명령어
 ```
-du	Acc = M1
-duu	Acc = M2
-duuu	Acc = M3
-gu	M1 = Acc
-guu	M2 = Acc
-guuu	M3 = Acc
+geu	Acc = M1
+geuu	Acc = M2
+geuuu	Acc = M3
+gru	M1 = Acc
+gruu	M2 = Acc
+gruuu	M3 = Acc
 ```
 
 #### 임의 메모리 조작 명령어
 ```
-de	Acc = Ptr
-dee	Acc = M[Ptr]
-ru	Ptr = Acc
-ruu	M[Ptr] = Acc
+rgu	Acc = Ptr
+rguu	Acc = M[Ptr]
+reu	Ptr = Acc
+reuu	M[Ptr] = Acc
 ```
 
 ### 조건부 분기/반복문
 ```
-ge	CKPT #1
-gee	CKPT #2
-geee	CKPT #3
-re	Jump to CKPT #1 if Acc = 0
-ree	Jump to CKPT #2 if Acc = 0
-reee	Jump to CKPT #3 if Acc = 0
+egu	CKPT #1
+eguu	CKPT #2
+eguuu	CKPT #3
+eru	JMP #1
+eruu	JMP #2
+eruuu	JMP #3
 ```
 
 ### 화면 입출력문
 ```
-gg	Input Acc
-rr	Print Acc
+rguuu	Acc = stdin
+reuuu	stdout = Acc
 ```
 
 ## 예문
