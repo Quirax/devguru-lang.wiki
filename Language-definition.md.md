@@ -48,10 +48,10 @@ eruuu	JMP #3
 ```
 
 ### 화면 입출력문
-```
-rguuu	Acc = stdin
-reuuu	stdout = Acc
-```
+| 명령어 | 문법 | 기능 | 예시 |
+|-|-|-|-|
+| `reuuu` | `reuuu` | `stdin`으로부터 값을 가져와 `Acc`에 저장 | `reuuu` -> `Acc` = (`stdin`) |
+| `rguuu` | `rguuu` | `Acc`의 값을 `stdout`에 출력 (ASCII 코드로 처리) | `rguuu` -> (`stdout`) = `Acc` |
 
 ## 예문
 ```
