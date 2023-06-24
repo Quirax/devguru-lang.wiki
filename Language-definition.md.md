@@ -20,14 +20,10 @@
 
 ### 메모리 조작 명령어
 #### 지정 메모리 조작 명령어
-```
-geu	Acc = M1
-geuu	Acc = M2
-geuuu	Acc = M3
-gru	M1 = Acc
-gruu	M2 = Acc
-gruuu	M3 = Acc
-```
+| 명령어 | 문법 | 기능 | 예시 |
+|-|-|-|-|
+| `geu...` | `geu[u[u[...]]]` | `u`의 갯수에 해당하는 `Memory`의 값을 `Acc`에 로드한다 | `geuuu` -> `Acc` = `M3` |
+| `gru...` | `gru[u[u[...]]]` | `u`의 갯수에 해당하는 `Memory`에 `Acc`의 값을 저장한다 | `gruuu` -> `M3` = `Acc` |
 
 #### 임의 메모리 조작 명령어
 ```
