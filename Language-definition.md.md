@@ -26,22 +26,18 @@
 | `gru...` | `gru[u[u[...]]]` | `u`의 갯수에 해당하는 `Memory`에 `Acc`의 값을 저장한다 | `gruuu` -> `M3` = `Acc` |
 
 #### 임의 메모리 조작 명령어
-```
-rgu	Acc = Ptr
-rguu	Acc = M[Ptr]
-reu	Ptr = Acc
-reuu	M[Ptr] = Acc
-```
+| 명령어 | 문법 | 기능 | 예시 |
+|-|-|-|-|
+| `reu`  | `reu`  | `Ptr`의 값을 `Acc`에 로드한다 | `reu` -> `Acc` = `Ptr` |
+| `reuu` | `reuu` | `Ptr`의 값에 해당하는 `Memory`의 값을 `Acc`에 로드한다 | `reuu` -> `Acc` = `M[Ptr]` |
+| `rgu`  | `rgu`  | `Acc`의 값을 `Ptr`에 저장한다 | `rgu` -> `Ptr` = `Acc` |
+| `rguu` | `rguu` | `Ptr`의 값에 해당하는 `Memory`에 `Acc`의 값을 저장한다 | `rguu` -> `M[Ptr]` = `Acc` |
 
 ### 조건부 분기/반복문
-```
-egu	CKPT #1
-eguu	CKPT #2
-eguuu	CKPT #3
-eru	JMP #1
-eruu	JMP #2
-eruuu	JMP #3
-```
+| 명령어 | 문법 | 기능 | 예시 |
+|-|-|-|-|
+| `egu...`  | `egu[u[u[...]]]`  | `u`의 갯수에 해당하는 `Checkpoint`를 현재 `PC`로 지정한다 | `eguuu` -> `CKPT #3` = `PC` |
+| `eru...`  | `eru[u[u[...]]]`  | `u`의 갯수에 해당하는 `Checkpoint`의 값으로 Jump한다 | `eruuu` -> `PC` = `CKPT #3` |
 
 ### 화면 입출력문
 | 명령어 | 문법 | 기능 | 예시 |
