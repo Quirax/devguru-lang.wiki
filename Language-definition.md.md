@@ -37,7 +37,7 @@
 | 명령어 | 문법 | 기능 | 예시 |
 |-|-|-|-|
 | `egu...`  | `egu[u[u[...]]]`  | `u`의 갯수에 해당하는 `Checkpoint`를 현재 `PC`로 지정한다 | `eguuu` -> `CKPT #3` = `PC` |
-| `eru...`  | `eru[u[u[...]]]`  | `u`의 갯수에 해당하는 `Checkpoint`의 값으로 Jump한다 | `eruuu` -> `PC` = `CKPT #3` |
+| `eru...`  | `eru[u[u[...]]]`  | `Acc != 0`일 때, `u`의 갯수에 해당하는 `Checkpoint`의 값으로 Jump한다 | `eruuu` -> `PC` = `CKPT #3` |
 
 ### 화면 입출력문
 | 명령어 | 문법 | 기능 | 예시 |
