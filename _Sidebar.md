@@ -1,4 +1,5 @@
 - [언어 정의](Language-definition.md)
+- [인터프리터 사용법](How-to-Use-Interpreter.md)
 - 기타 문서
     - [주요계획서](Proposal.md)
     - [개발계획서](Plan.md)
