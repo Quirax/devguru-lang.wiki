@@ -1,5 +1,3 @@
-(작성중)
-
 'Devguru'를 구성하는 6개 알파벳 `d`, `e`, `v`, `g`, `r`, `u`의 조합과 패턴을 기반으로 한, 난해한 프로그래밍 언어(Esoteric Programming Language, a.k.a. Esolang)
 
 ## 저장공간
