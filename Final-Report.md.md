@@ -27,26 +27,39 @@
     - 테스트는 예제 코드를 입력 후 의도된 대로 Machine의 상태가 결정되는지 확인함으로써 결정
 - 참고자료: https://johngrib.github.io/wiki/pattern/interpreter/
 
-## 스프린트별 개발 목표 및 계획
-참고: 타 프로젝트 기타 여러 사정에 의하여 변경될 수 있음
+## 스프린트별 작업 내용
 
-### 1차 스프린트: 메모리 조작 및 모니터 출력 구현
+### 1차 스프린트
 - 기간: 06/05 ~ 06/25
 
-1. 스크립트 입력(stdin pipe, file)
-2. 명령어 단위별 tokenize
-3. 테스트 스크립트 작성
-4. ACC 조작 구현: ++, -- , =0
-5. 메모리 저장 및 로드 구현
-6. 화면 입출력 구현
+#### 작업내용 요약
+* 스크립트 입력
+* 명령어 단위별 tokenize
+* 테스트 스크립트 작성
+* Acc 조작 구현
+* 메모리 저장 및 로드 구현
+* 화면 입출력 구현
+* 각종 객체 정의
+* 언어 완성
 
-### 2차 스프린트: 조건부 분기 및 반복 구현
+#### 세부 내용
+[wiki/1차 스프린트#세부 내용](https://github.com/quirax-lee/devguru-lang/wiki/SprintReport-1.md#%EC%84%B8%EB%B6%80-%EB%82%B4%EC%9A%A9) 참조
+
+### 2차 스프린트
 - 기간: 06/26 ~ 07/16
 
-1. PTR 이용 메모리 임의 접근 구현
-2. 조건부 분기/반복문 구현
+#### 작업내용 요약
+* PTR 이용 메모리 임의 접근 구현
+* 조건부 분기/반복문 구현
+* 언어 설계 정리
+
+#### 세부 내용
+[wiki/2차 스프린트#세부 내용](https://github.com/quirax-lee/devguru-lang/wiki/SprintReport-2.md#%EC%84%B8%EB%B6%80-%EB%82%B4%EC%9A%A9) 참조
 
 ### 3차 스프린트: 예제 코드 작성
 - 기간: 07/17 ~ 08/06
 
-1. 샘플 코드 작성 및 테스트
+#### 작업내용 요약
+
+#### 세부 내용
+[wiki/3차 스프린트#세부 내용](https://github.com/quirax-lee/devguru-lang/wiki/SprintReport-3.md#%EC%84%B8%EB%B6%80-%EB%82%B4%EC%9A%A9) 참조
