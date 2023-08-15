@@ -57,9 +57,15 @@
 [wiki/2차 스프린트#세부 내용](https://github.com/quirax-lee/devguru-lang/wiki/SprintReport-2.md#%EC%84%B8%EB%B6%80-%EB%82%B4%EC%9A%A9) 참조
 
 ### 3차 스프린트: 예제 코드 작성
-- 기간: 07/17 ~ 08/06
+- 기간: 07/17 ~ 08/16
 
 #### 작업내용 요약
+* 샘플 코드 작성
+* 인터프리터 사용법 작성
+* 조건부 분기/반복 관련 언어 문법 개선
+* verbose log 관련 처리
 
 #### 세부 내용
 [wiki/3차 스프린트#세부 내용](https://github.com/quirax-lee/devguru-lang/wiki/SprintReport-3.md#%EC%84%B8%EB%B6%80-%EB%82%B4%EC%9A%A9) 참조
+
+## 총평
