@@ -1,139 +1,52 @@
-## 부호 확인
-1. 실행 방법: `M3`에 부호를 확인하려는 값을 입력 후 실행
-2. 실행 결과: `Acc`의 값이
-   1. `-1`: 음수
-   2. `0`: 0
-   3. `1`: 양수
+주제: 난해한 프로그래밍 언어(Esolang, Esoteric programming language) "devguru" 개발
 
-```
-geuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-egu d
-eguu
-eguuu
-```
+## 목표
+- d, e, v, g, r, u 문자의 조합 및 패턴으로 구성된 언어 정의
+- 상기 언어로 작성된 스크립트에 따라 조건 분기 및 임의 위치의 메모리 변경 등을 수행하는 프로그램("인터프리터") 작성
 
-## 덧셈
-1. 실행 방법: `M3`과 `M4`에 더할 수를 각각 입력 후 실행
-2. 실행 결과: `Acc = M3 + M4`
+### 참고자료
+- 참고 언어
+    - Brainfuck 및 그 기반 JazzLang
+    - JSFuck
+    - NULL
+    - 엄랭, 몰?랭
 
-```
-geuuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-eguu
-geuuu gru geuuuu gruu
-eguuuu
-geu d gru
-geuu v gruu
-eruuuu
-v eruuuuu
-eguuu
-geuuu gru geuuuu gruu
-eguuuu
-geu v gru
-geuu d gruu
-eruuuu
-v eruuuuu
-egu
-geuuu gru
-eguuuuu
-geu
-```
+## 기술적 검토
+![image](https://github.com/quirax-lee/devguru-lang/assets/127095244/b2830f07-78fd-4cc5-b15b-462c7ee52023)
+- 전체적으로 인터프리터 패턴을 만족
+    - Machine 객체는 Context로서, Operator 배열, Memory 배열, Register 객체(ACC, PTR, PC) 및 Checkpoint 배열을 관리함
+    - Interpreter는 Parser로서, Machine 객체로부터 다음 명령어 객체를 받아온 뒤 해당 객체를 실행함
+    - Operator는 Nonterminal Expression으로서, Memory, Register, Checkpoint 객체 등으로부터 전달된 값을 이용하여 명령을 수행
+    - Memory, Register, Checkpoint는 Terminal Expression으로서, Machine 객체의 getter/setter 등을 이용하여 값을 불러오거나 저장함
+- 프로그램은 다음과 같은 초기화 과정을 거친 뒤, Interpreter를 호출하여 실행함
+    1. stdin이나 file로부터 스크립트를 입력받음
+    2. 입력된 스크립트를 tokenize함
+    3. token별로 명령어 Machine의 명령어 객체 배열에 저장함
+- 개발 언어는 ts
+- 테스트는 jest로 수행
+    - 테스트는 예제 코드를 입력 후 의도된 대로 Machine의 상태가 결정되는지 확인함으로써 결정
+- 참고자료: https://johngrib.github.io/wiki/pattern/interpreter/
 
-## 뺄셈
-1. 실행 방법: `M3`에 본래 수, `M4`에 뺄 수를 각각 입력 후 실행
-2. 실행 결과: `Acc = M3 - M4`
+## 스프린트별 개발 목표 및 계획
+참고: 타 프로젝트 기타 여러 사정에 의하여 변경될 수 있음
 
-```
-geuuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-eguu
-geuuu gru geuuuu gruu
-eguuuu
-geu v gru
-geuu v gruu
-eruuuu
-v eruuuuu
-eguuu
-geuuu gru geuuuu gruu
-eguuuu
-geu d gru
-geuu d gruu
-eruuuu
-v eruuuuu
-egu
-geuuu gru
-eguuuuu
-geu
-```
+### 1차 스프린트: 메모리 조작 및 모니터 출력 구현
+- 기간: 06/05 ~ 06/25
 
-## 두 수의 크기 비교
-1. 실행 방법: `M5`와 `M6`에 비교할 두 수를 각각 입력 후 실행
-2. 실행 결과: `Acc`의 값이
-   1. `-1`: `M6`이 더 큼
-   2. `0`: 두 수가 같음
-   3. `1`: `M5`가 더 큼
-3. 참고: 내부적으로 [`M6`에서 `M5`를 뺀](#뺄셈) 후 그 [결과값의 부호를 확인함](#부호-확인)
+1. 스크립트 입력(stdin pipe, file)
+2. 명령어 단위별 tokenize
+3. 테스트 스크립트 작성
+4. ACC 조작 구현: ++, -- , =0
+5. 메모리 저장 및 로드 구현
+6. 화면 입출력 구현
 
-```
-geuuuuu gruuu
-geuuuuuu gruuuu
-geuuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-eguu
-geuuu gru geuuuu gruu
-eguuuu
-geu v gru
-geuu v gruu
-eruuuu
-v eruuuuu
-eguuu
-geuuu gru geuuuu gruu
-eguuuu
-geu d gru
-geuu d gruu
-eruuuu
-v eruuuuu
-egu
-geuuu gru
-v eruuuuu
-eguuuuu
-geu
-gruuu
-geuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-egu d
-eguu
-eguuu
-```
+### 2차 스프린트: 조건부 분기 및 반복 구현
+- 기간: 06/26 ~ 07/16
 
-## Hello, world
-1. 실행 방법: `npm start examples/hello_world`
-2. 실행 결과: 다음 문구가 출력됨: `Hello, world!`
+1. PTR 이용 메모리 임의 접근 구현
+2. 조건부 분기/반복문 구현
 
-스크립트는 [이 파일](https://github.com/quirax-lee/devguru-lang/blob/main/examples/hello_world)을 참조
+### 3차 스프린트: 예제 코드 작성
+- 기간: 07/17 ~ 08/06
+
+1. 샘플 코드 작성 및 테스트
