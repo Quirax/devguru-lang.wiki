@@ -69,3 +69,9 @@
 [wiki/3차 스프린트#세부 내용](https://github.com/quirax-lee/devguru-lang/wiki/SprintReport-3.md#%EC%84%B8%EB%B6%80-%EB%82%B4%EC%9A%A9) 참조
 
 ## 총평
+- 스터디에 뒤늦게 끼어들면서, 해당 스터디와 관련된 내용을 많이 시도해보지는 못하고, 단순히 인터프리터 패턴에 최대한 충실한 것에 그친 부분은 아쉬움
+- [명령어 단위별로 토큰화하는 부분](https://github.com/quirax-lee/devguru-lang/wiki/SprintReport-1.md#2a9be9c-%EB%AA%85%EB%A0%B9%EC%96%B4-%EB%8B%A8%EC%9C%84%EB%B3%84-%ED%86%A0%ED%81%B0%ED%99%94)을 구현할 때에는 객체지향적이지 않은 방식을 사용한 점이 아쉬움
+- [조건부 분기 및 반복문](https://github.com/quirax-lee/devguru-lang/wiki/Language-definition.md#%EC%A1%B0%EA%B1%B4%EB%B6%80-%EB%B6%84%EA%B8%B0%EB%B0%98%EB%B3%B5%EB%AC%B8)을 구현할 때에는 `egu...` 명령어와 `eru...` 명령어가 상당히 결합되어 있고, `eru...` 명령어 구현 시 열화된 형태의 인터프리터가 포함되어 있는 점은 아쉬움
+- 그러나 패턴 설계와 그 설계에 맞춰서 개발하는 경험을 할 수 있어서 좋았음
+- 언어를 직접 자작해보는 경험은 새로웠으며, 이후 다양한 언어를 접하거나 심지어 만드는 경우에도 이번 프로젝트에서의 경험이 많은 도움이 될 것으로 기대함
+- 그 외에 애자일에 가장 입각한 프로젝트 운영을 경험할 수 있는, 현재까지 참여한 프로젝트들 중에서 가장 애자일스러웠던 프로젝트였음
