@@ -6,16 +6,7 @@
    3. `1`: 양수
 
 ```
-geuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-egu d
-eguu
-eguuu
+geuuu eruuuuuu v eru eguuuuuu gru gruu eguuuu geu v gru eruuuuu d eruu eguuuuu geuu d gruu eruuuu v eruuu egu d eguu eguuu
 ```
 
 ## 덧셈
@@ -23,31 +14,7 @@ eguuu
 2. 실행 결과: `Acc = M3 + M4`
 
 ```
-geuuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-eguu
-geuuu gru geuuuu gruu
-eguuuu
-geu d gru
-geuu v gruu
-eruuuu
-v eruuuuu
-eguuu
-geuuu gru geuuuu gruu
-eguuuu
-geu v gru
-geuu d gruu
-eruuuu
-v eruuuuu
-egu
-geuuu gru
-eguuuuu
-geu
+geuuuu eruuuuuu v eru eguuuuuu gru gruu eguuuu geu v gru eruuuuu d eruu eguuuuu geuu d gruu eruuuu v eruuu eguu geuuu gru geuuuu gruu eguuuu geu d gru geuu v gruu eruuuu v eruuuuu eguuu geuuu gru geuuuu gruu eguuuu geu v gru geuu d gruu eruuuu v eruuuuu egu geuuu gru eguuuuu geu
 ```
 
 ## 뺄셈
@@ -55,31 +22,7 @@ geu
 2. 실행 결과: `Acc = M3 - M4`
 
 ```
-geuuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-eguu
-geuuu gru geuuuu gruu
-eguuuu
-geu v gru
-geuu v gruu
-eruuuu
-v eruuuuu
-eguuu
-geuuu gru geuuuu gruu
-eguuuu
-geu d gru
-geuu d gruu
-eruuuu
-v eruuuuu
-egu
-geuuu gru
-eguuuuu
-geu
+geuuuu eruuuuuu v eru eguuuuuu gru gruu eguuuu geu v gru eruuuuu d eruu eguuuuu geuu d gruu eruuuu v eruuu eguu geuuu gru geuuuu gruu eguuuu geu v gru geuu v gruu eruuuu v eruuuuu eguuu geuuu gru geuuuu gruu eguuuu geu d gru geuu d gruu eruuuu v eruuuuu egu geuuu gru eguuuuu geu
 ```
 
 ## 두 수의 크기 비교
@@ -91,45 +34,7 @@ geu
 3. 참고: 내부적으로 [`M6`에서 `M5`를 뺀](#뺄셈) 후 그 [결과값의 부호를 확인함](#부호-확인)
 
 ```
-geuuuuu gruuu
-geuuuuuu gruuuu
-geuuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-eguu
-geuuu gru geuuuu gruu
-eguuuu
-geu v gru
-geuu v gruu
-eruuuu
-v eruuuuu
-eguuu
-geuuu gru geuuuu gruu
-eguuuu
-geu d gru
-geuu d gruu
-eruuuu
-v eruuuuu
-egu
-geuuu gru
-v eruuuuu
-eguuuuu
-geu
-gruuu
-geuuu eruuuuuu v eru
-eguuuuuu
-gru gruu
-eguuuu
-geu v gru eruuuuu d eruu
-eguuuuu
-geuu d gruu eruuuu v eruuu
-egu d
-eguu
-eguuu
+geuuuuu gruuu geuuuuuu gruuuu geuuuu eruuuuuu v eru eguuuuuu gru gruu eguuuu geu v gru eruuuuu d eruu eguuuuu geuu d gruu eruuuu v eruuu eguu geuuu gru geuuuu gruu eguuuu geu v gru geuu v gruu eruuuu v eruuuuu eguuu geuuu gru geuuuu gruu eguuuu geu d gru geuu d gruu eruuuu v eruuuuu egu geuuu gru v eruuuuu eguuuuu geu gruuu geuuu eruuuuuu v eru eguuuuuu gru gruu eguuuu geu v gru eruuuuu d eruu eguuuuu geuu d gruu eruuuu v eruuu egu d eguu eguuu
 ```
 
 ## Hello, world
